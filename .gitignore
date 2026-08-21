@@ -1,0 +1,31 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Large Datasets and Raw Files
+data/raw/
+data/clustering/
+data/processed/*.fasta
+data/processed/*.tsv
+data/splits/
+
+# Embeddings & Heavy Precomputed Arrays (>100MB)
+embeddings/
+results/plm_test_l4_probs.npy
+results/baseline/*.m8
+tmp/
+
+# Standalone Binaries and Local Wheels
+bin/
+libs/
+
+# Generated local test runs
+reports/
+
+# IDE / System files
+.DS_Store
+.vscode/
+.idea/
