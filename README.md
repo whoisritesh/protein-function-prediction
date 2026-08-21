@@ -30,3 +30,19 @@ An end-to-end deep learning framework for **Enzyme Commission (EC) number classi
 ---
 
 ## Directory Structure
+.
+├── predict.py                     # Unified inference & HTML report generator
+├── run_all.sh                     # Master end-to-end pipeline reproduction script
+├── requirements.txt               # Dependencies
+├── results/
+│   ├── hierarchical_head.pt       # Trained neural model weights & vocabularies
+│   └── final_benchmark_summary.tsv
+├── src/
+│   ├── data/                      # Swiss-Prot parsing & cluster splitting
+│   ├── plm/                       # ESM-2 multi-GPU feature extraction
+│   ├── models/                    # Hierarchical neural network training
+│   └── evaluation/                # Hybrid decision fusion & baseline benchmarks
+└── sample_proteins.fasta          # Example multi-FASTA test input
+
+
+
